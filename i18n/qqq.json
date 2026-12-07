@@ -4,5 +4,10 @@
 			"Jim Tittsler"
 		]
 	},
-	"licensebycategory-copyright": "Footer copyright message substituted in place of {{msg-mw|Copyright}} when the page's category indicates a specific license (CC-BY, CC0, or public domain). $1 is the full HTML sentence describing that license, set by LicenseByCategoryHooks::onSkinCopyrightFooter."
+	"licensebycategory-copyright-cc-by": "Footer copyright notice, used in place of {{msg-mw|Copyright-footer}} on pages in a CC-BY category. $1 is a link to the license, with {{msg-mw|Licensebycategory-name-cc-by}} as its text.",
+	"licensebycategory-copyright-cc0": "Footer copyright notice, used in place of {{msg-mw|Copyright-footer}} on pages in a CC0 category. $1 is a link to the license, with {{msg-mw|Licensebycategory-name-cc0}} as its text.",
+	"licensebycategory-copyright-pd": "Footer copyright notice, used in place of {{msg-mw|Copyright-footer}} on pages in the public domain category. $1 is a link to the public domain policy page, with {{msg-mw|Licensebycategory-name-pd}} as its text.",
+	"licensebycategory-name-cc-by": "Name of the Creative Commons Attribution license. Used as link text in {{msg-mw|Licensebycategory-copyright-cc-by}} and as the alternative text of the footer license icon.",
+	"licensebycategory-name-cc0": "Name of the CC0 Public Domain Dedication. Used as link text in {{msg-mw|Licensebycategory-copyright-cc0}} and as the alternative text of the footer license icon.",
+	"licensebycategory-name-pd": "Name of a public domain dedication. Used as link text in {{msg-mw|Licensebycategory-copyright-pd}} and as the alternative text of the footer license icon."
 }

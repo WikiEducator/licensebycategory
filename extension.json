@@ -1,6 +1,6 @@
 {
 	"name": "LicenseByCategory",
-	"version": "1.2.1",
+	"version": "2.0.0",
 	"author": [
 		"[https://wikieducator.org/User:JimTittsler Jim Tittsler]"
 	],
@@ -9,19 +9,28 @@
 	"license-name": "GPL-2.0-or-later",
 	"type": "other",
 	"requires": {
-		"MediaWiki": ">= 1.35.0"
+		"MediaWiki": ">= 1.43.0"
 	},
-	"AutoloadClasses": {
-		"LicenseByCategoryHooks": "LicenseByCategory.php"
+	"AutoloadNamespaces": {
+		"MediaWiki\\Extension\\LicenseByCategory\\": "src/"
 	},
 	"MessagesDirs": {
 		"LicenseByCategory": [
 			"i18n"
 		]
 	},
+	"HookHandlers": {
+		"main": {
+			"class": "MediaWiki\\Extension\\LicenseByCategory\\Hooks",
+			"services": [
+				"MainConfig",
+				"LinkRenderer"
+			]
+		}
+	},
 	"Hooks": {
-		"OutputPageMakeCategoryLinks": "LicenseByCategoryHooks::onOutputPageMakeCategoryLinks",
-		"SkinCopyrightFooter": "LicenseByCategoryHooks::onSkinCopyrightFooter"
+		"BeforePageDisplay": "main",
+		"SkinCopyrightFooterMessage": "main"
 	},
 	"manifest_version": 2
 }

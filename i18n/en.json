@@ -4,5 +4,10 @@
 			"Jim Tittsler"
 		]
 	},
-	"licensebycategory-copyright": "$1"
+	"licensebycategory-copyright-cc-by": "Content is available under the $1.",
+	"licensebycategory-copyright-cc0": "Content is available under a $1.",
+	"licensebycategory-copyright-pd": "Content has been released under a $1.",
+	"licensebycategory-name-cc-by": "Creative Commons Attribution License",
+	"licensebycategory-name-cc0": "CC0 Public Domain Dedication",
+	"licensebycategory-name-pd": "Public Domain dedication"
 }
